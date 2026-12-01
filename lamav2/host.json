@@ -14,10 +14,6 @@
           "weight": 10
         },
         {
-          "host": "lama.wenext.love",
-          "weight": 5
-        },
-        {
           "host": "lama.wenext.icu",
           "weight": 5
         },
