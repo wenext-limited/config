@@ -2,6 +2,23 @@
   "replace": {
     "web.wenextinchat.com": "web-cf.wenext-gameparty.chat"
   },
+  "upload_hosts": [
+    {
+      "group_name": "user-upload-cos",
+      "nodes": [
+        {
+          "host": "inchat-user-1314119829.cos.eu-frankfurt.myqcloud.com",
+          "weight": 10,
+          "desc": "源站域名"
+        },
+        {
+          "host": "inchat-user-1314119829.cos.accelerate.myqcloud.com",
+          "weight": 1,
+          "desc": "兜底域名"
+        }
+      ]
+    }
+  ],
   "hosts": [
     {
       "group_name": "main",
@@ -60,6 +77,11 @@
         {
           "host": "inchat-user-1314119829.cos.eu-frankfurt.myqcloud.com",
           "weight": 1
+        },
+        {
+          "host": "inchat-user-1314119829.cos.accelerate.myqcloud.com",
+          "weight": 1,
+          "desc": "上传兜底域名"
         }
       ]
     },
