@@ -2,6 +2,23 @@
   "replace": {
     "web.hichat.cloud": "web-cf.wenext-hichat.chat"
   },
+  "upload_hosts": [
+    {
+      "group_name": "user-upload-ali",
+      "nodes": [
+        {
+          "host": "hichat-u.oss-accelerate.aliyuncs.com",
+          "weight": 10,
+          "desc": "源站域名"
+        },
+        {
+          "host": "hichat-u.oss-ap-southeast-1.aliyuncs.com",
+          "weight": 1,
+          "desc": "兜底域名"
+        }
+      ]
+    }
+  ],
   "hosts": [
     {
       "group_name": "main",
@@ -56,6 +73,11 @@
         {
           "host": "hichat-u.oss-accelerate.aliyuncs.com",
           "weight": 1
+        },
+        {
+          "host": "hichat-u.oss-ap-southeast-1.aliyuncs.com",
+          "weight": 1,
+          "desc": "上传兜底域名"
         }
       ]
     },
