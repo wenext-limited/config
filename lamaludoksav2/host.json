@@ -1,7 +1,25 @@
 {
+  "upload_hosts": [
+    {
+      "group_name": "user-upload-cos",
+      "nodes": [
+        {
+          "host": "lamajackaroo-user-1371118896.cos.eu-frankfurt.myqcloud.com",
+          "weight": 10,
+          "desc": "源站域名"
+        },
+        {
+          "host": "lamajackaroo-user-1371118896.cos.accelerate.myqcloud.com",
+          "weight": 1,
+          "desc": "兜底域名"
+        }
+      ]
+    }
+  ],
   "hosts": [
     {
       "group_name": "main",
+      "desc": "主域名",
       "nodes": [
         {
           "host": "api.lamajackaroo.chat",
@@ -11,11 +29,11 @@
           "host": "api.lamajackaroo.chat",
           "weight": 1
         }
-      ],
-      "desc": "主域名"
+      ]
     },
     {
       "group_name": "user-cdn-cos",
+      "desc": "腾讯云用户资源",
       "nodes": [
         {
           "host": "lamajackaroo-user-cf.wenext-resource.chat",
@@ -30,12 +48,17 @@
         {
           "host": "lamajackaroo-user-1371118896.cos.eu-frankfurt.myqcloud.com",
           "weight": 1
+        },
+        {
+          "host": "lamajackaroo-user-1371118896.cos.accelerate.myqcloud.com",
+          "weight": 1,
+          "desc": "上传兜底域名"
         }
-      ],
-      "desc": "腾讯云用户资源"
+      ]
     },
     {
       "group_name": "system-cdn-cos",
+      "desc": "腾讯云系统资源",
       "nodes": [
         {
           "host": "lamajackaroo-resource-cf.wenext-resource.chat",
@@ -51,11 +74,11 @@
           "host": "lamajackaroo-system-1371118896.cos.eu-frankfurt.myqcloud.com",
           "weight": 1
         }
-      ],
-      "desc": "腾讯云系统资源"
+      ]
     },
     {
       "group_name": "wenext-activity",
+      "desc": "新活动平台",
       "nodes": [
         {
           "host": "api-fra.wenext-activity.chat",
@@ -65,8 +88,7 @@
           "host": "api-fra.wenext-activity.top",
           "weight": 1
         }
-      ],
-      "desc": "新活动平台"
+      ]
     }
   ]
 }
