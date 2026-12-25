@@ -1,4 +1,21 @@
 {
+  "upload_hosts": [
+    {
+      "group_name": "user-upload-ali",
+      "nodes": [
+        {
+          "host": "wenext-yoki-user.oss-accelerate.aliyuncs.com",
+          "weight": 10,
+          "desc": "源站域名"
+        },
+        {
+          "host": "wenext-yoki-user.oss-ap-southeast-1.aliyuncs.com",
+          "weight": 1,
+          "desc": "兜底域名"
+        }
+      ]
+    }
+  ],
   "hosts": [
     {
       "group_name": "main",
